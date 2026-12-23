@@ -1,0 +1,6 @@
+program literals {
+    print("tab:\tquote:\" slash:\\ single:'");
+    print('\'', '\\', '"', "// not a comment");
+    print("two\nlines");
+    print(9223372036854775807);
+}

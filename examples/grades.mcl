@@ -1,0 +1,13 @@
+/* Works out a letter grade from two scores. */
+program grades {
+    string student = "Sam";
+    int exam = 88, project = 95;
+    float average = (exam + project) / 2.0;
+    char letter;
+
+    if (average > 90) letter = 'A';
+    else if (average > 80) letter = 'B';
+    else letter = 'C';
+
+    print(student, ": ", average, " (", letter, ")");
+}

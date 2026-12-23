@@ -1,0 +1,1 @@
+program p { print(1); } int x;

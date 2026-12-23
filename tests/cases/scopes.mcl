@@ -1,0 +1,13 @@
+program scopes {
+    int x = 1;
+    {
+        print(x);
+        int x = x + 1;
+        print(x);
+        { x = 10; }
+        print(x);
+    }
+    print(x);
+    if (x == 1) x = 7;
+    print(x);
+}

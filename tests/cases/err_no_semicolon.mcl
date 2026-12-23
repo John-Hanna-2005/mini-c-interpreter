@@ -1,0 +1,5 @@
+program p {
+    print("not printed");
+    int x = 1
+    print(x);
+}

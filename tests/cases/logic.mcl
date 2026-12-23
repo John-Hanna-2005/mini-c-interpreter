@@ -1,0 +1,7 @@
+program logic {
+    print(true || false && false, " ", !true || true);
+    print(1 < 2 && 2 > 1, " ", 1 == 1.0, " ", 'a' < 'b', " ", "abc" > "abd");
+    print(true == (1 < 2), " ", true != false);
+    /* The right side would divide by zero if it were evaluated. */
+    print(false && 1 / 0 == 1, " ", true || 1 / 0 == 1);
+}

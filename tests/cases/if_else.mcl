@@ -1,0 +1,11 @@
+program branches {
+    int n = 15;
+    if (n % 15 == 0) print("FizzBuzz");
+    else if (n % 5 == 0) print("Buzz");
+    else print(n);
+    // The else belongs to the nearest if.
+    if (true)
+        if (false) print("no");
+        else print("inner");
+    if (false) { print("no"); } else { print("else"); }
+}

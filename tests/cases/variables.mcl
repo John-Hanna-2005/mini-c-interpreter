@@ -1,0 +1,16 @@
+program variables {
+    int a = 5, b, c = a * 2;
+    b = c - a;
+    a += 1; b -= 2; c *= 3; c /= 4; c %= 4;
+    print(a, " ", b, " ", c);
+    float f = 3;
+    int truncated = -2.9;
+    f /= 2;
+    a *= 1.5;
+    print(f, " ", truncated, " ", a);
+    string s = "ab" + 'c';
+    s += "d";
+    char letter = 'z';
+    bool done = false;
+    print(s, letter, done);
+}
